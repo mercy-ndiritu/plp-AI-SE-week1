@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - E-Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>🎓 LearnHub</h1>
+                <p class="tagline">Your journey to knowledge starts here</p>
+            </div>
+            <div class="user-welcome">
+                <div id="userInfo" style="display: none;">
+                    <div class="user-info">
+                        <div class="user-avatar" id="userAvatar"></div>
+                        <span id="userName"></span>
+                    </div>
+                    <button class="logout-btn" onclick="logout()">Logout</button>
+                </div>
+                <button class="back-btn" onclick="showCourseList()">← Back to Courses</button>
+            </div>
+        </header>
+
+        <div id="loginContainer"></div>
+        <div id="courseList" class="course-grid"></div>
+        <div id="courseDetail" class="course-detail"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
